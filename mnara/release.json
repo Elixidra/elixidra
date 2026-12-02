@@ -1,12 +1,14 @@
 {
   "app": "mnara",
-  "version": "2.1.12",
-  "build": 72,
-  "tag": "v2.1.12",
-  "date": "2026-11-26",
+  "version": "2.1.13",
+  "build": 73,
+  "tag": "v2.1.13",
+  "date": "2026-12-02",
   "notes": [
-    "Arabic now reads right to left in the whole app.",
-    "Translation fixes in all 8 languages."
+    "New: Appearance setting — Auto (follow macOS),",
+    "Light or Dark, in Settings → General.",
+    "Every window now has a matching light and dark",
+    "design."
   ],
-  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v2.1.12/Mnara-2.1.12.dmg"
+  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v2.1.13/Mnara-2.1.13.dmg"
 }
