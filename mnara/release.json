@@ -1,14 +1,14 @@
 {
   "app": "mnara",
-  "version": "2.1.13",
-  "build": 73,
-  "tag": "v2.1.13",
+  "version": "2.1.14",
+  "build": 74,
+  "tag": "v2.1.14",
   "date": "2026-12-02",
   "notes": [
-    "New: Appearance setting — Auto (follow macOS),",
-    "Light or Dark, in Settings → General.",
-    "Every window now has a matching light and dark",
-    "design."
+    "App now matches your system theme.",
+    "Colors now match your system theme automatically.",
+    "Version set to 2.1.12.",
+    "Reliability improvements."
   ],
-  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v2.1.13/Mnara-2.1.13.dmg"
+  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v2.1.14/Mnara-2.1.14.dmg"
 }
