@@ -1,4 +1,4 @@
 :HL["/_next/static/chunks/2wmlvva-8vu6y.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"notion-templates","h":96,"c":"$Q2"}]]
-0:{"b":"R-7pxa1aNeHIc8GS1l0wN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"07_iL7pBlkswZrln5aErP","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
