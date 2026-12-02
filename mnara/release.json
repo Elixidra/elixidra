@@ -1,14 +1,12 @@
 {
   "app": "mnara",
-  "version": "2.1.14",
-  "build": 74,
-  "tag": "v2.1.14",
+  "version": "2.1.15",
+  "build": 75,
+  "tag": "v2.1.15",
   "date": "2026-12-02",
   "notes": [
-    "App now matches your system theme.",
-    "Colors now match your system theme automatically.",
-    "Version set to 2.1.12.",
-    "Reliability improvements."
+    "Fixed: the Light/Dark setting now applies to the",
+    "menu-bar window and every other window."
   ],
-  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v2.1.14/Mnara-2.1.14.dmg"
+  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v2.1.15/Mnara-2.1.15.dmg"
 }
