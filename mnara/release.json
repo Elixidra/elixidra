@@ -1,12 +1,12 @@
 {
   "app": "mnara",
-  "version": "2.1.15",
-  "build": 75,
-  "tag": "v2.1.15",
-  "date": "2026-12-02",
+  "version": "2.1.16",
+  "build": 76,
+  "tag": "v2.1.16",
+  "date": "2026-12-03",
   "notes": [
-    "Fixed: the Light/Dark setting now applies to the",
-    "menu-bar window and every other window."
+    "Try Mnara 2 free for 14 days offline.",
+    "Health check no longer needs admin rights."
   ],
-  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v2.1.15/Mnara-2.1.15.dmg"
+  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v2.1.16/Mnara-2.1.16.dmg"
 }
