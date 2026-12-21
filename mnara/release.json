@@ -1,11 +1,14 @@
 {
   "app": "mnara",
-  "version": "2.1.16",
-  "build": 76,
-  "tag": "v2.1.16",
-  "date": "2026-12-03",
+  "version": "3.0.0",
+  "build": 79,
+  "tag": "v3.0.0",
+  "date": "2026-12-21",
   "notes": [
-    "Health check no longer needs admin rights."
+    "Everything you have stays, including your Personal licence.",
+    "New: Mnara Developer, an optional yearly subscription with one local workspace for containers, ports, dev servers, services, local AI, databases, builds, VMs and read-only Kubernetes.",
+    "Topology, Insights and Flight Recorder, with alerts and exportable history.",
+    "Monitoring only: no admin rights, nothing sent to the cloud."
   ],
-  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v2.1.16/Mnara-2.1.16.dmg"
+  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.0/Mnara-3.0.0.dmg"
 }
