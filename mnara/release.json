@@ -1,13 +1,13 @@
 {
   "app": "mnara",
-  "version": "3.0.2",
-  "build": 84,
-  "tag": "v3.0.2",
+  "version": "3.0.3",
+  "build": 86,
+  "tag": "v3.0.3",
   "date": "2026-12-22",
   "notes": [
-    "The Developer workspace has a grouped sidebar, compact Overview cards and one Infrastructure card.",
-    "Edit Layout: add, remove and resize widgets from an Add Widget panel.",
-    "Click a container, model or dev server for read-only details; new Local AI and System pages."
+    "Settings → General has an Updates section: Check for Updates, check automatically and install automatically.",
+    "Alert sound, cooldown and thresholds stay visible and editable even while alerts are off.",
+    "Updates are always one click away in Settings, whichever Mnara edition you use."
   ],
-  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.2/Mnara-3.0.2.dmg"
+  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.3/Mnara-3.0.3.dmg"
 }
