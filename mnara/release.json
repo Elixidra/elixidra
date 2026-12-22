@@ -1,14 +1,13 @@
 {
   "app": "mnara",
-  "version": "3.0.0",
-  "build": 79,
-  "tag": "v3.0.0",
-  "date": "2026-12-21",
+  "version": "3.0.1",
+  "build": 82,
+  "tag": "v3.0.1",
+  "date": "2026-12-22",
   "notes": [
-    "Everything you have stays, including your Personal licence.",
-    "New: Mnara Developer, an optional yearly subscription with one local workspace for containers, ports, dev servers, services, local AI, databases, builds, VMs and read-only Kubernetes.",
-    "Topology, Insights and Flight Recorder, with alerts and exportable history.",
-    "Monitoring only: no admin rights, nothing sent to the cloud."
+    "The Developer workspace opens large, remembers its size and place, and uses Mnara's colours with live charts.",
+    "Integrations with no data stay out of the Overview; find them in Browse all integrations.",
+    "Developer users can install updates, open Settings and quit from the workspace."
   ],
-  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.0/Mnara-3.0.0.dmg"
+  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.1/Mnara-3.0.1.dmg"
 }
