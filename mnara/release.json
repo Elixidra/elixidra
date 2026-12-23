@@ -1,15 +1,14 @@
 {
   "app": "mnara",
-  "version": "3.0.4",
-  "build": 91,
-  "tag": "v3.0.4",
+  "version": "3.0.5",
+  "build": 92,
+  "tag": "v3.0.5",
   "date": "2026-12-23",
   "notes": [
-    "The menu bar icon opens the Mnara dropdown again, with every Mnara 2 tool, for Developer users too.",
-    "Docker, Local AI, Ports and Dev servers cards sit at the top of the dropdown; click one for details.",
-    "The full Developer workspace stays one click away with Open workspace.",
-    "Check for Updates is at the bottom of the dropdown and a clear Check Now button in Settings.",
-    "Integrations you allowed keep collecting after Mnara restarts or updates; before, they stayed empty until you turned them off and on."
+    "Mnara finds Ollama, Docker, Colima, open ports and dev servers by itself and offers Connect right in the dropdown.",
+    "After Connect, live data appears within seconds, with no addresses or settings to type.",
+    "The Local AI card names the model in memory and how much memory it uses.",
+    "Tools that aren't installed are listed as Not installed, with Set up one click away."
   ],
-  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.4/Mnara-3.0.4.dmg"
+  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.5/Mnara-3.0.5.dmg"
 }
