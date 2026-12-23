@@ -1,14 +1,14 @@
 {
   "app": "mnara",
-  "version": "3.0.5",
-  "build": 92,
-  "tag": "v3.0.5",
+  "version": "3.0.6",
+  "build": 93,
+  "tag": "v3.0.6",
   "date": "2026-12-23",
   "notes": [
-    "Mnara finds Ollama, Docker, Colima, open ports and dev servers by itself and offers Connect right in the dropdown.",
-    "After Connect, live data appears within seconds, with no addresses or settings to type.",
-    "The Local AI card names the model in memory and how much memory it uses.",
-    "Tools that aren't installed are listed as Not installed, with Set up one click away."
+    "Colima, Podman and Docker connect by themselves when they run; a stopped tool is named instead of hiding the others.",
+    "Ports counts only real conflicts: two different programs on one port, named in plain words.",
+    "The Servers card lists every program that listens, grouped as dev servers, databases, web servers and other services, with the memory each really uses.",
+    "The Developer cards are smaller, so the Mac cards below stay in view."
   ],
-  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.5/Mnara-3.0.5.dmg"
+  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.6/Mnara-3.0.6.dmg"
 }
