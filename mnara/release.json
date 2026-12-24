@@ -1,13 +1,13 @@
 {
   "app": "mnara",
-  "version": "3.0.7",
-  "build": 94,
-  "tag": "v3.0.7",
+  "version": "3.0.8",
+  "build": 96,
+  "tag": "v3.0.8",
   "date": "2026-12-24",
   "notes": [
-    "A copy that was modified or re-signed by someone else no longer unlocks paid features, and shows where to get the real app.",
-    "Personal licences are confirmed by Elixidra's own server, so an edited date no longer gives endless offline use.",
-    "If that server is briefly unreachable, paid licences keep working for 30 days."
+    "The Developer workspace shows real data on every page and connects the safe tools on your Mac by itself; the others get a one-click Connect.",
+    "Settings shows each integration as Connected, Found or Not installed, and developer alerts can be edited in plain words.",
+    "New Developer users go straight to their workspace, and the activation link opens the Developer box first."
   ],
-  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.7/Mnara-3.0.7.dmg"
+  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.8/Mnara-3.0.8.dmg"
 }
