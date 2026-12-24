@@ -1,14 +1,13 @@
 {
   "app": "mnara",
-  "version": "3.0.6",
-  "build": 93,
-  "tag": "v3.0.6",
-  "date": "2026-12-23",
+  "version": "3.0.7",
+  "build": 94,
+  "tag": "v3.0.7",
+  "date": "2026-12-24",
   "notes": [
-    "Colima, Podman and Docker connect by themselves when they run; a stopped tool is named instead of hiding the others.",
-    "Ports counts only real conflicts: two different programs on one port, named in plain words.",
-    "The Servers card lists every program that listens, grouped as dev servers, databases, web servers and other services, with the memory each really uses.",
-    "The Developer cards are smaller, so the Mac cards below stay in view."
+    "A copy that was modified or re-signed by someone else no longer unlocks paid features, and shows where to get the real app.",
+    "Personal licences are confirmed by Elixidra's own server, so an edited date no longer gives endless offline use.",
+    "If that server is briefly unreachable, paid licences keep working for 30 days."
   ],
-  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.6/Mnara-3.0.6.dmg"
+  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.7/Mnara-3.0.7.dmg"
 }
