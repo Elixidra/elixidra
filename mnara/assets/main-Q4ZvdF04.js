@@ -1,0 +1,1 @@
+import{R as o,j as e,a,L as t,D as r,b as s}from"./index-BhIL7E7A.js";import{A as n}from"./App-DoLmyERh.js";o.createRoot(document.getElementById("root")).render(e.jsx(a.StrictMode,{children:e.jsx(t,{locale:"en",children:window.location.pathname.includes("/developer/thanks")?e.jsx(r,{}):window.location.pathname.includes("/developer")?e.jsx(s,{}):e.jsx(n,{})})}));
