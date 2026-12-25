@@ -1,13 +1,11 @@
 {
   "app": "mnara",
-  "version": "3.0.8",
-  "build": 96,
-  "tag": "v3.0.8",
-  "date": "2026-12-24",
+  "version": "3.0.9",
+  "build": 99,
+  "tag": "v3.0.9",
+  "date": "2026-12-25",
   "notes": [
-    "The Developer workspace shows real data on every page and connects the safe tools on your Mac by itself; the others get a one-click Connect.",
-    "Settings shows each integration as Connected, Found or Not installed, and developer alerts can be edited in plain words.",
-    "New Developer users go straight to their workspace, and the activation link opens the Developer box first."
+    "Mnara 3.0.9 fixes: Ollama's own model runner is no longer shown as a separate tool; Ports and Servers no longer flash Unavailable while their first reading loads; a stopped Podman or local AI server says it isn't running instead of showing an error; names in the workspace are shown in full; Local AI no longer flashes Unavailable after launch."
   ],
-  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.8/Mnara-3.0.8.dmg"
+  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.9/Mnara-3.0.9.dmg"
 }
