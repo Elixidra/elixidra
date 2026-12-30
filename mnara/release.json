@@ -1,14 +1,12 @@
 {
   "app": "mnara",
-  "version": "3.0.9",
-  "build": 99,
-  "tag": "v3.0.9",
-  "date": "2026-12-25",
+  "version": "3.0.10",
+  "build": 102,
+  "tag": "v3.0.10",
+  "date": "2026-12-30",
   "notes": [
-    "Ollama's own model runner no longer shows up as a second tool.",
-    "Ports and Servers no longer show Unavailable while their first reading loads, and a stopped Podman says it isn't running instead of showing an error.",
-    "Names in the workspace are no longer cut off in the middle.",
-    "Local AI no longer shows Unavailable for a few seconds after launch."
+    "The CPU inspector now shows each app's real CPU use on Apple silicon Macs (it was far too low).",
+    "Settings → License shows the cancel notice and its error messages in your language."
   ],
-  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.9/Mnara-3.0.9.dmg"
+  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.0.10/Mnara-3.0.10.dmg"
 }
