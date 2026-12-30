@@ -1,15 +1,13 @@
 {
   "app": "mnara",
-  "version": "3.1.0",
-  "build": 105,
-  "tag": "v3.1.0",
+  "version": "3.2.0",
+  "build": 106,
+  "tag": "v3.2.0",
   "date": "2026-12-30",
   "notes": [
-    "Developer: a disk cleaner for Xcode, node_modules in folders you pick, unused Docker images, package caches (npm, Yarn, pnpm, Homebrew, pip/uv) and old simulators. It shows what goes and its size first, and deletes nothing until you confirm.",
-    "Developer: see the program behind a listening port and stop your own program after you confirm. macOS and root programs are locked.",
-    "Developer: start, stop and restart Docker containers and read live logs, in the dropdown and the workspace. Containers and volumes are never deleted.",
-    "Mnara 3 Developer Team: one shared key for 5, 10 or 25 Macs, bought on the website, with a team page to see your Macs and free a seat.",
-    "Settings → Developer → Allow actions is on by default; turn it off to keep Mnara read-only, as in 3.0."
+    "Developer: manage local AI models: load and unload a model, download new ones with progress, and delete one after you confirm.",
+    "Developer: get a notification when a long Xcode, npm or cargo build finishes, with how long it took.",
+    "Local AI says “not running” when Ollama doesn't answer, like the Docker card."
   ],
-  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.1.0/Mnara-3.1.0.dmg"
+  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.2.0/Mnara-3.2.0.dmg"
 }
