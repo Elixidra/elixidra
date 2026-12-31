@@ -1,13 +1,15 @@
 {
   "app": "mnara",
-  "version": "3.2.0",
-  "build": 106,
-  "tag": "v3.2.0",
-  "date": "2026-12-30",
+  "version": "3.3.0",
+  "build": 107,
+  "tag": "v3.3.0",
+  "date": "2026-12-31",
   "notes": [
-    "Developer: manage local AI models: load and unload a model, download new ones with progress, and delete one after you confirm.",
-    "Developer: get a notification when a long Xcode, npm or cargo build finishes, with how long it took.",
-    "Local AI says “not running” when Ollama doesn't answer, like the Docker card."
+    "Developer: project profiles switch the local services and settings for a project in one step, after you confirm. Mnara checks Colima and never starts it for you.",
+    "Battery health history: daily capacity and cycle readings stay on your Mac, with a Battery page in History, CSV export and an optional alert.",
+    "A stopped container shows “Stopped”, and Restart now after a language change never leaves two copies running.",
+    "During the Developer grace period you can enter a new activation code.",
+    "History names every measurement in your language, and a stopped program leaves the Ports card at once."
   ],
-  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.2.0/Mnara-3.2.0.dmg"
+  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.3.0/Mnara-3.3.0.dmg"
 }
