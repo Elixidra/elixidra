@@ -1,15 +1,13 @@
 {
   "app": "mnara",
-  "version": "3.3.0",
-  "build": 107,
-  "tag": "v3.3.0",
+  "version": "3.3.1",
+  "build": 108,
+  "tag": "v3.3.1",
   "date": "2026-12-31",
   "notes": [
-    "Developer: project profiles switch the local services and settings for a project in one step, after you confirm. Mnara checks Colima and never starts it for you.",
-    "Battery health history: daily capacity and cycle readings stay on your Mac, with a Battery page in History, CSV export and an optional alert.",
-    "A stopped container shows “Stopped”, and Restart now after a language change never leaves two copies running.",
-    "During the Developer grace period you can enter a new activation code.",
-    "History names every measurement in your language, and a stopped program leaves the Ports card at once."
+    "Energy: see how much power your Mac uses now, its energy today, this week and this month, and an estimated cost once you enter your electricity price.",
+    "Energy history keeps 30 days with CSV export, plus an estimate of which apps add to the power use (by CPU time). Readings come from your Mac's own power sensor.",
+    "The trial strip now says “Personal trial”, and Arabic shows Arabic size units everywhere."
   ],
-  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.3.0/Mnara-3.3.0.dmg"
+  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.3.1/Mnara-3.3.1.dmg"
 }
