@@ -1,0 +1,1 @@
+import{R as o,j as e,a,L as s,D as r,b as t,s as n}from"./index-vgVvCkvL.js";import{A as l}from"./App-BtV7k_oF.js";o.createRoot(document.getElementById("root")).render(e.jsx(a.StrictMode,{children:e.jsx(s,{locale:"en",children:window.location.pathname.includes("/developer/thanks")?e.jsx(r,{}):window.location.pathname.includes("/developer")?e.jsx(t,{}):e.jsx(l,{})})}));n();

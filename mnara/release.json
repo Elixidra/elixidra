@@ -1,13 +1,13 @@
 {
   "app": "mnara",
-  "version": "3.3.1",
-  "build": 108,
-  "tag": "v3.3.1",
-  "date": "2026-12-31",
+  "version": "3.5.0",
+  "build": 110,
+  "tag": "v3.5.0",
+  "date": "2027-01-01",
   "notes": [
-    "Energy: see how much power your Mac uses now, its energy today, this week and this month, and an estimated cost once you enter your electricity price.",
-    "Energy history keeps 30 days with CSV export, plus an estimate of which apps add to the power use (by CPU time). Readings come from your Mac's own power sensor.",
-    "The trial strip now says “Personal trial”, and Arabic shows Arabic size units everywhere."
+    "Shortcuts: use Mnara from the Shortcuts app, Spotlight and Siri with 5 actions: Get Mac status, Clean caches, Stop process on port, Start container and Stop container.",
+    "Actions that change something ask you to confirm first and say exactly what they will do.",
+    "Buying for a team? Settings → License links to one Mnara 3 Developer licence for 5, 10 or 25 Macs."
   ],
-  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.3.1/Mnara-3.3.1.dmg"
+  "download": "https://github.com/Elixidra/Mnara-updates/releases/download/v3.5.0/Mnara-3.5.0.dmg"
 }
